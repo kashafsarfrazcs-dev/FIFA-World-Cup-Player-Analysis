@@ -220,7 +220,7 @@ If no matching player exists in the dataset, the dashboard displays an empty res
 
 ##  Project Structure
 
-text
+```text
 FIFA-World-Cup-Player-Analysis/
 │
 ├── data/
@@ -246,27 +246,22 @@ FIFA-World-Cup-Player-Analysis/
 ├── fifa project documentation.docx
 ├── .gitignore
 └── README.md
-
-
 ---
 
 ##  Installation and Setup
 
 ### 1. Clone the Repository
 
-bash
 git clone https://github.com/kashafsarfrazcs-dev/FIFA-World-Cup-Player-Analysis.git
 
 
 ### 2. Navigate to the Project Directory
 
-bash
 cd FIFA-World-Cup-Player-Analysis
 
 
 ### 3. Create a Virtual Environment
 
-bash
 python -m venv venv
 
 
@@ -274,19 +269,16 @@ python -m venv venv
 
 #### Windows
 
-bash
 venv\Scripts\activate
 
 
 ### 5. Install Dependencies
 
-bash
 pip install -r requirements.txt
 
 
 ### 6. Run the Streamlit Dashboard
 
-bash
 streamlit run app.py
 
 
@@ -294,22 +286,20 @@ streamlit run app.py
 
 ##  Data Analysis Workflow
 
-text
-Raw Dataset
-     ↓
-Data Exploration
-     ↓
-Data Cleaning
-     ↓
-Statistical Analysis
-     ↓
-Data Visualization
-     ↓
-Interactive Streamlit Dashboard
-     ↓
-Player Performance Insights
-
-
+```text
+1. Raw FIFA Player Dataset
+          ↓
+2. Data Exploration
+          ↓
+3. Data Cleaning and Preparation
+          ↓
+4. Statistical Analysis
+          ↓
+5. Data Visualization
+          ↓
+6. Interactive Streamlit Dashboard
+          ↓
+7. Player Performance Insights
 ---
 
 ##  Screenshots
