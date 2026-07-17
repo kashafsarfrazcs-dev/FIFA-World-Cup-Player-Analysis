@@ -246,9 +246,10 @@ FIFA-World-Cup-Player-Analysis/
 ├── fifa project documentation.docx
 ├── .gitignore
 └── README.md
+```
 ---
 
-##  Installation and Setup
+###  Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -300,9 +301,10 @@ streamlit run app.py
 6. Interactive Streamlit Dashboard
           ↓
 7. Player Performance Insights
+```
 ---
 
-##  Screenshots
+###  Screenshots
 
 The project includes screenshots demonstrating:
 
